@@ -1,4 +1,4 @@
-Welcome to the emeraldproductions wiki!
+Welcome to the emeraldproductions wiki! Character sheet wiki can be found on my [Roll20 fork](https://github.com/clevett/roll20-character-sheets/wiki).
 
 # Functions
 
